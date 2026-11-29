@@ -1,6 +1,6 @@
 # week6
 
-> **定理 2.6.1 (拉普拉斯定理)**
+> **定理 2.6.1 (Laplace 定理)**
 > 
 > 在 $n$ 阶行列式 $\left|A\right|$ 中, 取定 $k$ 行, 则这 $k$ 行元素形成的所有 $k$ 阶子式与它们自己的代数余子式的乘积之和等于 $\left|A\right|$.
 
@@ -10,7 +10,7 @@
 
 ## 2.6-4(1)
 
-设 $\left|A\right|$ 是关于 $1,2,\cdots,n$ 这 $n$ 个数的范德蒙行列式. 计算:
+设 $\left|A\right|$ 是关于 $1,2,\cdots,n$ 这 $n$ 个数的 Vandermonde 行列式. 计算:
 
 $$
 A\begin{bmatrix}1,2,\cdots,n-1\\2,3,\cdots,n\end{bmatrix}.
@@ -18,7 +18,7 @@ $$
 
 ### 解答 2.6-4(1)
 
-由范德蒙行列式的计算公式, 范德蒙行列式为
+由 Vandermonde 行列式的计算公式, Vandermonde 行列式为
 
 $$
 \left|A\right|=\left|\begin{array}{cccc}
@@ -45,7 +45,7 @@ a_{2}^{n-2}&a_{3}^{n-2}&\cdots&a_{n}^{n-2}
 \end{array}\right|.
 $$
 
-这是关于 $a_{2},a_{3},\cdots,a_{n}$ 的 $n-1$ 阶范德蒙行列式, 由范德蒙行列式的计算公式, 其值为
+这是关于 $a_{2},a_{3},\cdots,a_{n}$ 的 $n-1$ 阶 Vandermonde 行列式, 由 Vandermonde 行列式的计算公式, 其值为
 
 $$
 \prod_{2\le{}i<{}j\le{}n}\left(a_{j}-a_{i}\right)=\prod_{2\le{}i<{}j\le{}n}\left(j-i\right).

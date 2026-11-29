@@ -234,7 +234,7 @@ $\blacksquare$
 
 ## 4.6-12
 
-在欧几里得空间 $\mathbb{R}^{4}$ 中, 设向量组
+在 Euclid 空间 $\mathbb{R}^{4}$ 中, 设向量组
 
 $$
 \alpha_{1}=\begin{bmatrix}1\\1\\0\\0\end{bmatrix},
@@ -246,7 +246,7 @@ $$
 
 ### 解答 4.6-12
 
-由施密特正交化方法.
+由 Schmidt 正交化方法.
 
 令 $\beta_{1}=\alpha_{1}=\left(1,1,0,0\right)^{\top}$.
 

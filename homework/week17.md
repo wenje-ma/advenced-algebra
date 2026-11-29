@@ -116,7 +116,7 @@ $\blacksquare$
 
 ## 5.2-5
 
-设 $A,B$ 分别是 $s\times{}n$, $n\times{}m$ 矩阵, 证明西尔维斯特秩不等式:
+设 $A,B$ 分别是 $s\times{}n$, $n\times{}m$ 矩阵, 证明 Sylvester 秩不等式:
 
 $$
 \operatorname{rank}\left(AB\right)\ge\operatorname{rank}\left(A\right)+\operatorname{rank}\left(B\right)-n.

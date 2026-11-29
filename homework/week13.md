@@ -116,7 +116,7 @@ $$
 \left|A\right|=\left|BB^{\top}\right|=\left|B\right|\left|B^{\top}\right|=\left|B\right|^{2}.
 $$
 
-由范德蒙行列式的计算公式, $B$ 是范德蒙矩阵,
+由 Vandermonde 行列式的计算公式, $B$ 是 Vandermonde 矩阵,
 
 $$
 \left|B\right|=\left(x_{2}-x_{1}\right)\left(x_{3}-x_{1}\right)\left(x_{3}-x_{2}\right).

@@ -178,7 +178,7 @@ $$
 
 基础解系: $\alpha_{1}=\left(-2,1,0\right)^{\top}$, $\alpha_{2}=\left(2,0,1\right)^{\top}$.
 
-由施密特正交化方法:
+由 Schmidt 正交化方法:
 
 $$
 \beta_{1}=\alpha_{1}=\left(-2,1,0\right)^{\top}.

@@ -239,7 +239,7 @@ k_{1}a_{1}^{r-1}+k_{2}a_{2}^{r-1}+\cdots+k_{r}a_{r}^{r-1}=0.
 \end{cases}
 $$
 
-由范德蒙行列式的计算公式, 其系数行列式为 $r$ 阶范德蒙行列式:
+由 Vandermonde 行列式的计算公式, 其系数行列式为 $r$ 阶 Vandermonde 行列式:
 
 $$
 \left|\begin{array}{cccc}

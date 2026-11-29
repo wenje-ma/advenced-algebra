@@ -136,7 +136,7 @@ D=\left|\begin{array}{cccc}
 \end{array}\right|.
 $$
 
-由**范德蒙行列式**的计算公式, 这是范德蒙行列式,
+由**Vandermonde 行列式**的计算公式, 这是 Vandermonde 行列式,
 
 $$
 D=\prod_{1\le{}i<{}j\le{}s}\left(a^{j}-a^{i}\right).

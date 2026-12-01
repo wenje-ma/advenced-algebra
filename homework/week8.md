@@ -38,7 +38,7 @@
 
 > **定理 3.4.8 (向量组的秩等于其生成子空间的维数)**
 > 
-> $K^{n}$ 中向量组 $\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$ 的一个极大线性无关组是由这个向量组生成的子空间 $U=\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rangle$ 的一个基, 从而 $\dim\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rangle=\text{rank}\left\{\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\}$.
+> $K^{n}$ 中向量组 $\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$ 的一个极大线性无关组是由这个向量组生成的子空间 $U=\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rang$ 的一个基, 从而 $\dim\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rang=\text{rank}\left\{\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\}$.
 
 ## 3.3-11
 
@@ -169,16 +169,16 @@ $\blacksquare$
 
 由**定义 3.4.1 (基)**的要求, 需验证两个条件: 线性无关, 且 $U$ 中每一个向量都可以由 $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$ 线性表出. 已知第二个条件成立, 只需验证线性无关.
 
-因为 $U$ 中每一个向量都可以由 $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$ 线性表出, 所以 $U\subseteq\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rangle$.
+因为 $U$ 中每一个向量都可以由 $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$ 线性表出, 所以 $U\subseteq\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rang$.
 
-又因为 $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\in{}U$, 且 $U$ 是子空间, 所以 $\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rangle\subseteq{}U$.
+又因为 $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\in{}U$, 且 $U$ 是子空间, 所以 $\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rang\subseteq{}U$.
 
-因此 $U=\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rangle$.
+因此 $U=\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rang$.
 
 由**定理 3.4.8 (向量组的秩等于其生成子空间的维数)**,
 
 $$
-\dim\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rangle=\text{rank}\left\{\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\}.
+\dim\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\rang=\text{rank}\left\{\alpha_{1},\alpha_{2},\cdots,\alpha_{r}\right\}.
 $$
 
 又 $\dim{}U=r$, 故

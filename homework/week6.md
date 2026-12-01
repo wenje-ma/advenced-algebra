@@ -6,7 +6,7 @@
 
 > **命题 3.1.1 (线性表出与方程组有解的关系)**
 > 
-> 数域 $K$ 上 $n$ 元线性方程组 $x_{1}\alpha_{1}+x_{2}\alpha_{2}+\cdots+x_{n}\alpha_{n}=\beta$ 有解 $\Leftrightarrow$ $\beta$ 可以由 $\alpha_{1},\alpha_{2},\cdots,\alpha_{n}$ 线性表出 $\Leftrightarrow$ $\beta\in\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{n}\right\rangle$.
+> 数域 $K$ 上 $n$ 元线性方程组 $x_{1}\alpha_{1}+x_{2}\alpha_{2}+\cdots+x_{n}\alpha_{n}=\beta$ 有解 $\Leftrightarrow$ $\beta$ 可以由 $\alpha_{1},\alpha_{2},\cdots,\alpha_{n}$ 线性表出 $\Leftrightarrow$ $\beta\in\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{n}\right\rang$.
 
 ## 2.6-4(1)
 

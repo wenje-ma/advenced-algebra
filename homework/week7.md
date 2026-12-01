@@ -38,7 +38,7 @@
 
 > **定理 3.4.8 (向量组的秩等于其生成子空间的维数)**
 > 
-> $K^{n}$ 中向量组 $\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$ 的一个极大线性无关组是由这个向量组生成的子空间 $U=\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rangle$ 的一个基, 从而 $\dim\left\langle\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rangle=\text{rank}\left\{\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\}$.
+> $K^{n}$ 中向量组 $\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$ 的一个极大线性无关组是由这个向量组生成的子空间 $U=\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rang$ 的一个基, 从而 $\dim\left\lang\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\rang=\text{rank}\left\{\alpha_{1},\alpha_{2},\cdots,\alpha_{s}\right\}$.
 
 ## 3.2-6
 

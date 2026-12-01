@@ -351,13 +351,13 @@ $$
 \dim{}W=n-\text{rank}\left(A\right)=n-r.
 $$
 
-$\delta_{1},\delta_{2},\cdots,\delta_{m}$ 都是 $W$ 中的向量, 故 $\left\langle\delta_{1},\delta_{2},\cdots,\delta_{m}\right\rangle\subseteq{}W$.
+$\delta_{1},\delta_{2},\cdots,\delta_{m}$ 都是 $W$ 中的向量, 故 $\left\lang\delta_{1},\delta_{2},\cdots,\delta_{m}\right\rang\subseteq{}W$.
 
 因此
 
 $$
 \text{rank}\left\{\delta_{1},\delta_{2},\cdots,\delta_{m}\right\}
-=\dim\left\langle\delta_{1},\delta_{2},\cdots,\delta_{m}\right\rangle
+=\dim\left\lang\delta_{1},\delta_{2},\cdots,\delta_{m}\right\rang
 \le\dim{}W=n-r.
 $$
 

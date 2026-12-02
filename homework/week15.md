@@ -2,10 +2,10 @@
 
 ## 4.5-15
 
-设 $A,B,C,D$ 都是 $n$ 级矩阵, 并且 $\lvert{}A\rvert\ne0$, $AC=CA$. 证明:
+设 $A,B,C,D$ 都是 $n$ 级矩阵, 并且 $\lv{}A\rv\ne0$, $AC=CA$. 证明:
 
 $$
-\lvert\begin{array}{cc}A&B\\C&D\end{array}\rvert=\lvert{}AD-CB\rvert.
+\lv\begin{array}{cc}A&B\\C&D\end{array}\rv=\lv{}AD-CB\rv.
 $$
 
 ## 4.6-1(3)
@@ -40,7 +40,7 @@ $$
 
 ## 4.6-12
 
-在 Euclid 空间 $\mathbb{R}^{4}$ 中, 设向量组
+在 Euclid 空间 $\bb{R}^{4}$ 中, 设向量组
 
 $$
 \alpha_{1}=\begin{bmatrix}1\\1\\0\\0\end{bmatrix},

@@ -21,7 +21,7 @@ $$
 设 $A,B$ 分别是 $s\times{}n$, $n\times{}m$ 矩阵, 证明 Sylvester 秩不等式:
 
 $$
-\operatorname{rank}(AB)\ge\operatorname{rank}(A)+\operatorname{rank}(B)-n.
+\op{rank}(AB)\ge\op{rank}(A)+\op{rank}(B)-n.
 $$
 
 ## 5.3-1

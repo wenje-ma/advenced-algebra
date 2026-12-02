@@ -14,10 +14,10 @@ $$
 
 ## 6.1-11
 
-设 $n$ 级实对称矩阵 $A$ 的全部特征值按大小顺序排成: $\lambda_{1}\ge\lambda_{2}\ge\cdots\ge\lambda_{n}$. 证明: 对于 $\mathbb{R}^{n}$ 中任一列向量 $\alpha\ne0$, 都有
+设 $n$ 级实对称矩阵 $A$ 的全部特征值按大小顺序排成: $\lambda_{1}\ge\lambda_{2}\ge\cd\ge\lambda_{n}$. 证明: 对于 $\bb{R}^{n}$ 中任一列向量 $\alpha\ne0$, 都有
 
 $$
-\lambda_{1}\ge\frac{\alpha^{\top}A\alpha}{\alpha^{\top}\alpha}\ge\lambda_{n}.
+\lambda_{1}\ge\fr{\alpha^{\top}A\alpha}{\alpha^{\top}\alpha}\ge\lambda_{n}.
 $$
 
 ## 6.2-1
@@ -26,7 +26,7 @@ $$
 
 ## 6.2-4
 
-设 $X^{\top}AX$ 是一个 $n$ 元实二次型, 证明: 如果 $\mathbb{R}^{n}$ 中有列向量 $\alpha_{1},\alpha_{2}$, 使得 $\alpha_{1}^{\top}A\alpha_{1}>0$, $\alpha_{2}^{\top}A\alpha_{2}<0$, 则 $\mathbb{R}^{n}$ 中有非零列向量 $\alpha$, 使得 $\alpha^{\top}A\alpha=0$.
+设 $X^{\top}AX$ 是一个 $n$ 元实二次型, 证明: 如果 $\bb{R}^{n}$ 中有列向量 $\alpha_{1},\alpha_{2}$, 使得 $\alpha_{1}^{\top}A\alpha_{1}>0$, $\alpha_{2}^{\top}A\alpha_{2}<0$, 则 $\bb{R}^{n}$ 中有非零列向量 $\alpha$, 使得 $\alpha^{\top}A\alpha=0$.
 
 ## 6.2-6
 
@@ -37,7 +37,7 @@ $$
 证明: 复数域上 $n$ 元二次型 (简称为复二次型) $X^{\top}AX$ 能经过非退化线性替换化成下述形式的标准形:
 
 $$
-z_{1}^{2}+z_{2}^{2}+\cdots+z_{r}^{2},
+z_{1}^{2}+z_{2}^{2}+\cd+z_{r}^{2},
 $$
 
 其中 $r$ 是二次型 $X^{\top}AX$ 的秩. 这种形式的标准形称为 $X^{\top}AX$ 的规范形, 它只含平方项, 且平方项的系数为 $1$ 或 $0$.

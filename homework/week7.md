@@ -54,4 +54,4 @@ $$
 x_{1}\alpha_{1}+x_{2}\alpha_{2}+\cdots+x_{n}\alpha_{n}=\beta
 $$
 
-对任何 $\beta\in{}K^{n}$ 都有解的充分必要条件是它的系数行列式 $\left|A\right|\ne0$.
+对任何 $\beta\in{}K^{n}$ 都有解的充分必要条件是它的系数行列式 $\lvert{}A\rvert\ne0$.

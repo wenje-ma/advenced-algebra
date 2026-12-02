@@ -2,10 +2,10 @@
 
 ## 4.5-15
 
-设 $A,B,C,D$ 都是 $n$ 级矩阵, 并且 $|A|\ne0$, $AC=CA$. 证明:
+设 $A,B,C,D$ 都是 $n$ 级矩阵, 并且 $\left|A\right|\ne0$, $AC=CA$. 证明:
 
 $$
-|\begin{array}{cc}A&B\\C&D\end{array}|=|AD-CB|.
+\left|\begin{array}{cc}A&B\\C&D\end{array}\right|=\left|AD-CB\right|.
 $$
 
 ## 4.6-1(3)

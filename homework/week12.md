@@ -5,16 +5,16 @@
 计算:
 
 $$
-\left[\begin{array}{ccc}
+[\begin{array}{ccc}
 \lambda&1&0\\
 0&\lambda&1\\
 0&0&\lambda
-\end{array}\right]^{n},n\text{~是正整数}.
+\end{array}]^{n},n\text{~是正整数}.
 $$
 
 ## 4.1-10
 
-证明: 如果 $A=\frac{1}{2}\left(B+I\right)$, 则 $A^{2}=A$ 当且仅当 $B^{2}=I$.
+证明: 如果 $A=\frac{1}{2}(B+I)$, 则 $A^{2}=A$ 当且仅当 $B^{2}=I$.
 
 ## 4.2-2
 

@@ -2,7 +2,7 @@
 
 ## 3.7-5
 
-设 $n$ 个方程的 $n$ 元齐次线性方程组的系数矩阵 $A$ 的行列式等于零, 并且 $A$ 的 $\left(k,l\right)$ 元的代数余子式 $A_{kl}\ne0$. 证明:
+设 $n$ 个方程的 $n$ 元齐次线性方程组的系数矩阵 $A$ 的行列式等于零, 并且 $A$ 的 $(k,l)$ 元的代数余子式 $A_{kl}\ne0$. 证明:
 
 $$
 \eta_{1}=\begin{bmatrix}A_{k1}\\A_{k2}\\\vdots\\A_{kn}\end{bmatrix}
@@ -12,7 +12,7 @@ $$
 
 ## 3.7-7
 
-设 $A_{1}$ 是 $s\times{}n$ 矩阵 $A=\left(a_{ij}\right)$ 的前 $s-1$ 行组成的子矩阵. 证明: 如果以 $A_{1}$ 为系数矩阵的齐次线性方程组的解都是方程
+设 $A_{1}$ 是 $s\times{}n$ 矩阵 $A=(a_{ij})$ 的前 $s-1$ 行组成的子矩阵. 证明: 如果以 $A_{1}$ 为系数矩阵的齐次线性方程组的解都是方程
 
 $$
 a_{s1}x_{1}+a_{s2}x_{2}+\cdots+a_{sn}x_{n}=0
@@ -62,16 +62,16 @@ $$
 设
 
 $$
-A=\left[\begin{array}{ccc}
+A=[\begin{array}{ccc}
 \lambda&0&0\\
 0&\lambda&0\\
 0&0&\lambda
-\end{array}\right],
-B=\left[\begin{array}{ccc}
+\end{array}],
+B=[\begin{array}{ccc}
 0&1&0\\
 0&0&1\\
 0&0&0
-\end{array}\right].
+\end{array}].
 $$
 
 求 $A+B$.
@@ -81,12 +81,12 @@ $$
 设 $I$ 是 $n$ 级单位矩阵, $J$ 是元素全为 $1$ 的 $n$ 级矩阵. 设
 
 $$
-M=\left[\begin{array}{cccc}
+M=[\begin{array}{cccc}
 k&\lambda&\cdots&\lambda\\
 \lambda&k&\cdots&\lambda\\
 \vdots&\vdots&&\vdots\\
 \lambda&\lambda&\cdots&k
-\end{array}\right]_{n\times{}n}.
+\end{array}]_{n\times{}n}.
 $$
 
 把 $M$ 表示成 $xI+yJ$ 的形式, 其中 $x,y$ 是待定系数.

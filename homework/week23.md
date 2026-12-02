@@ -5,20 +5,20 @@
 设
 
 $$
-f\left(x\right)=x^{5}+7x^{4}+19x^{3}+26x^{2}+20x+8\in\mathbb{Q}\left[x\right],
+f(x)=x^{5}+7x^{4}+19x^{3}+26x^{2}+20x+8\in\mathbb{Q}[x],
 $$
 
-判断 $-2$ 是不是多项式 $f\left(x\right)$ 的根, 如果是的话, 它是几重根?
+判断 $-2$ 是不是多项式 $f(x)$ 的根, 如果是的话, 它是几重根?
 
 ## 7.6-4
 
 设
 
 $$
-f\left(x\right)=x^{4}-5x^{3}+ax^{2}+bx+9\in\mathbb{Q}\left[x\right],
+f(x)=x^{4}-5x^{3}+ax^{2}+bx+9\in\mathbb{Q}[x],
 $$
 
-如果 $3$ 是 $f\left(x\right)$ 的二重根, 求 $a,b$.
+如果 $3$ 是 $f(x)$ 的二重根, 求 $a,b$.
 
 ## 7.6-8
 

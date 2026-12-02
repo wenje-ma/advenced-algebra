@@ -46,12 +46,12 @@ $$
 求下述矩阵 $A$ 的列空间的一个基和行空间的维数:
 
 $$
-A=\left[\begin{array}{rrrr}
+A=[\begin{array}{rrrr}
 1&3&-2&-7\\
 0&-1&-3&4\\
 5&2&0&1\\
 1&4&1&-11
-\end{array}\right].
+\end{array}].
 $$
 
 ## 3.5-4
@@ -59,9 +59,9 @@ $$
 对于 $\lambda$ 的不同的值, 下述矩阵的秩分别是多少?
 
 $$
-\left[\begin{array}{rrrr}
+[\begin{array}{rrrr}
 1&\lambda&-1&2\\
 2&-1&\lambda&5\\
 1&10&-6&1
-\end{array}\right].
+\end{array}].
 $$

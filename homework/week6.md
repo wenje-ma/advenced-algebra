@@ -2,7 +2,7 @@
 
 ## 2.6-4(1)
 
-设 $\left|A\right|$ 是关于 $1,2,\cdots,n$ 这 $n$ 个数的 Vandermonde 行列式. 计算:
+设 $|A|$ 是关于 $1,2,\cdots,n$ 这 $n$ 个数的 Vandermonde 行列式. 计算:
 
 $$
 A\begin{bmatrix}1,2,\cdots,n-1\\2,3,\cdots,n\end{bmatrix}.
@@ -41,14 +41,14 @@ $$
 \alpha_{4}=\begin{bmatrix}1\\1\\1\\1\end{bmatrix}.
 $$
 
-证明: $K^{4}$ 中任一向量 $\alpha=\left(a_{1},a_{2},a_{3},a_{4}\right)^{\top}$ 可以由向量组 $\alpha_{1},\alpha_{2},\alpha_{3},\alpha_{4}$ 线性表出, 并且表出方式唯一, 写出这种表出方式.
+证明: $K^{4}$ 中任一向量 $\alpha=(a_{1},a_{2},a_{3},a_{4})^{\top}$ 可以由向量组 $\alpha_{1},\alpha_{2},\alpha_{3},\alpha_{4}$ 线性表出, 并且表出方式唯一, 写出这种表出方式.
 
 ## 3.1-8
 
 设 $r<{}n$, 证明 $K^{n}$ 的下述子集 $W$ 是一个子空间:
 
 $$
-W=\left\{\left(a_{1},a_{2},\cdots,a_{r},0,\cdots,0\right)\mid{}a_{i}\in{}K,i=1,2,\cdots,r\right\}.
+W=\{(a_{1},a_{2},\cdots,a_{r},0,\cdots,0)\mid{}a_{i}\in{}K,i=1,2,\cdots,r\}.
 $$
 
 ## 3.2-2(1)

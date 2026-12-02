@@ -5,15 +5,15 @@
 解下列矩阵方程:
 
 $$
-\left[\begin{array}{rrr}
+[\begin{array}{rrr}
 1&-2&0\\
 4&-2&-1\\
 -3&1&2
-\end{array}\right]X=\left[\begin{array}{rr}
+\end{array}]X=[\begin{array}{rr}
 -1&4\\
 2&5\\
 1&-3
-\end{array}\right].
+\end{array}].
 $$
 
 ## 4.4-11
@@ -25,7 +25,7 @@ $$
 证明: 如果 $n$ 级矩阵 $A$ 满足 $A^{2}=I$ (此时称 $A$ 是对合矩阵), 则
 
 $$
-\text{rank}\left(I+A\right)+\text{rank}\left(I-A\right)=n.
+\text{rank}(I+A)+\text{rank}(I-A)=n.
 $$
 
 ## 4.5-5
@@ -33,7 +33,7 @@ $$
 证明: 如果 $n$ 级矩阵 $A$ 满足 $A^{2}=A$ (此时称 $A$ 是幂等矩阵), 则
 
 $$
-\text{rank}\left(A\right)+\text{rank}\left(I-A\right)=n.
+\text{rank}(A)+\text{rank}(I-A)=n.
 $$
 
 ## 4.5-6
@@ -45,10 +45,10 @@ $$
 设 $A$ 是 $n$ 级矩阵 ( $n\ge2$ ), 证明:
 
 $$
-\text{rank}\left(A^{*}\right)=
+\text{rank}(A^{*})=
 \begin{cases}
-n,&\text{当~}\text{rank}\left(A\right)=n;\\
-1,&\text{当~}\text{rank}\left(A\right)=n-1;\\
-0,&\text{当~}\text{rank}\left(A\right)<{}n-1.
+n,&\text{当~}\text{rank}(A)=n;\\
+1,&\text{当~}\text{rank}(A)=n-1;\\
+0,&\text{当~}\text{rank}(A)<{}n-1.
 \end{cases}
 $$

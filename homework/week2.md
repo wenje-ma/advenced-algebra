@@ -9,10 +9,10 @@
 令
 
 $$
-\mathbb{Q}\left(i\right)=\left\{a+bi\mid{}a,b\in\mathbb{Q}\right\},
+\mathbb{Q}(i)=\{a+bi\mid{}a,b\in\mathbb{Q}\},
 $$
 
-证明: $\mathbb{Q}\left(i\right)$ 是一个数域.
+证明: $\mathbb{Q}(i)$ 是一个数域.
 
 ## 2.1-1(1)
 
@@ -30,9 +30,9 @@ $$
 
 求下列 $n$ 元排列的逆序数:
 
-(1) $\left(n-1\right)\left(n-2\right)\cdots21n$;
+(1) $(n-1)(n-2)\cdots21n$;
 
-(2) $23\cdots\left(n-1\right)n1$.
+(2) $23\cdots(n-1)n1$.
 
 ## 2.1-8
 

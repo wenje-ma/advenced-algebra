@@ -5,11 +5,11 @@
 求下列矩阵的相抵标准形:
 
 $$
-A=\left[\begin{array}{rr}
+A=[\begin{array}{rr}
 1&-2\\
 -3&-6\\
 2&-4
-\end{array}\right].
+\end{array}].
 $$
 
 ## 5.2-4
@@ -21,7 +21,7 @@ $$
 设 $A,B$ 分别是 $s\times{}n$, $n\times{}m$ 矩阵, 证明 Sylvester 秩不等式:
 
 $$
-\operatorname{rank}\left(AB\right)\ge\operatorname{rank}\left(A\right)+\operatorname{rank}\left(B\right)-n.
+\operatorname{rank}(AB)\ge\operatorname{rank}(A)+\operatorname{rank}(B)-n.
 $$
 
 ## 5.3-1
@@ -33,7 +33,7 @@ $$
 证明: 如果 $A_{1}\sim{}B_{1}$, $A_{2}\sim{}B_{2}$, 则
 
 $$
-\left[\begin{array}{cc}A_{1}&0\\0&A_{2}\end{array}\right]\sim\left[\begin{array}{cc}B_{1}&0\\0&B_{2}\end{array}\right].
+[\begin{array}{cc}A_{1}&0\\0&A_{2}\end{array}]\sim[\begin{array}{cc}B_{1}&0\\0&B_{2}\end{array}].
 $$
 
 ## 5.4-8

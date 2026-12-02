@@ -31,14 +31,14 @@ $$
 设
 
 $$
-A=\left[\begin{array}{rrrr}
+A=[\begin{array}{rrrr}
 1&0&2&1\\
 -1&2&1&3\\
 1&2&5&5
-\end{array}\right].
+\end{array}].
 $$
 
-令 $\mathcal{A}\left(\alpha\right)=A\alpha$, $\forall\alpha\in{}K^{4}$.
+令 $\mathcal{A}(\alpha)=A\alpha$, $\forall\alpha\in{}K^{4}$.
 
 (1) 求 $\operatorname{Im}\mathcal{A}$ 的维数和一个基;
 
@@ -46,16 +46,16 @@ $$
 
 ## 5.1-4
 
-写出 $\mathbb{Z}$ 对于模 $3$ 同余关系的商集 $\mathbb{Z}/\left(3\right)$.
+写出 $\mathbb{Z}$ 对于模 $3$ 同余关系的商集 $\mathbb{Z}/(3)$.
 
 ## 5.2-1(1)
 
 求下列矩阵的相抵标准形:
 
 $$
-A=\left[\begin{array}{rrr}
+A=[\begin{array}{rrr}
 1&-1&3\\
 -2&3&-11\\
 4&-5&17
-\end{array}\right].
+\end{array}].
 $$

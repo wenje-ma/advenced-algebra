@@ -5,7 +5,7 @@
 设数域 $K$ 上 $n$ 级矩阵 $A=(a_{ij})$, 它的 $(i,j)$ 元的代数余子式记作 $A_{ij}$. 把 $A$ 的每个元素都加上同一个数 $t$, 得到的矩阵记作 $A(t)=(a_{ij}+t)$. 证明:
 
 $$
-\lv{}A(t)\rv=\lv{}A\rv+t\sum_{i=1}^{n}\sum_{j=1}^{n}A_{ij}.
+\lvert{}A(t)\rvert=\lvert{}A\rvert+t\sum_{i=1}^{n}\sum_{j=1}^{n}A_{ij}.
 $$
 
 ## 2.4-12
@@ -15,23 +15,23 @@ $$
 (1)
 
 $$
-\lv\begin{array}{cccc}
-1+x_{1}y_{1}&1+x_{1}y_{2}&\cd&1+x_{1}y_{n}\\
-1+x_{2}y_{1}&1+x_{2}y_{2}&\cd&1+x_{2}y_{n}\\
+\lvert\begin{array}{cccc}
+1+x_{1}y_{1}&1+x_{1}y_{2}&\cdots&1+x_{1}y_{n}\\
+1+x_{2}y_{1}&1+x_{2}y_{2}&\cdots&1+x_{2}y_{n}\\
 \vdots&\vdots&&\vdots\\
-1+x_{n}y_{1}&1+x_{n}y_{2}&\cd&1+x_{n}y_{n}
-\end{array}\rv.
+1+x_{n}y_{1}&1+x_{n}y_{2}&\cdots&1+x_{n}y_{n}
+\end{array}\rvert.
 $$
 
 (2)
 
 $$
-\lv\begin{array}{cccc}
-1+t&t&\cd&t\\
-t&2+t&\cd&t\\
+\lvert\begin{array}{cccc}
+1+t&t&\cdots&t\\
+t&2+t&\cdots&t\\
 \vdots&\vdots&&\vdots\\
-t&t&\cd&n+t
-\end{array}\rv.
+t&t&\cdots&n+t
+\end{array}\rvert.
 $$
 
 ## 2.5-4
@@ -79,12 +79,12 @@ $$
 计算下述行列式:
 
 $$
-\lv\begin{array}{cccccc}
-0&\cd&0&a_{11}&\cd&a_{1k}\\
+\lvert\begin{array}{cccccc}
+0&\cdots&0&a_{11}&\cdots&a_{1k}\\
 \vdots&&\vdots&\vdots&&\vdots\\
-0&\cd&0&a_{k1}&\cd&a_{kk}\\
-b_{11}&\cd&b_{1r}&c_{11}&\cd&c_{1k}\\
+0&\cdots&0&a_{k1}&\cdots&a_{kk}\\
+b_{11}&\cdots&b_{1r}&c_{11}&\cdots&c_{1k}\\
 \vdots&&\vdots&\vdots&&\vdots\\
-b_{r1}&\cd&b_{rr}&c_{r1}&\cd&c_{rk}
-\end{array}\rv.
+b_{r1}&\cdots&b_{rr}&c_{r1}&\cdots&c_{rk}
+\end{array}\rvert.
 $$

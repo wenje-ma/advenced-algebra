@@ -12,23 +12,23 @@ $$
 
 ## 3.2-7
 
-证明: 如果向量 $\beta$ 可以由向量组 $\alpha_{1},\cd,\alpha_{s}$ 线性表出, 则表出方式唯一的充分必要条件是 $\alpha_{1},\cd,\alpha_{s}$ 线性无关.
+证明: 如果向量 $\beta$ 可以由向量组 $\alpha_{1},\cdots,\alpha_{s}$ 线性表出, 则表出方式唯一的充分必要条件是 $\alpha_{1},\cdots,\alpha_{s}$ 线性无关.
 
 ## 3.2-9
 
-证明: 由非零向量组成的向量组 $\alpha_{1},\alpha_{2},\cd,\alpha_{s}$ $(s\ge2)$ 线性无关的充分必要条件是: 每一个 $\alpha_{i}$ $(1<{}i\le{}s)$ 都不能用它前面的向量线性表出.
+证明: 由非零向量组成的向量组 $\alpha_{1},\alpha_{2},\cdots,\alpha_{s}$ $(s\ge2)$ 线性无关的充分必要条件是: 每一个 $\alpha_{i}$ $(1<{}i\le{}s)$ 都不能用它前面的向量线性表出.
 
 ## 3.2-11
 
-设 $a_{1},a_{2},\cd,a_{r}$ 是两两不同的数, $r\le{}n$. 令
+设 $a_{1},a_{2},\cdots,a_{r}$ 是两两不同的数, $r\le{}n$. 令
 
 $$
 \alpha_{1}=\begin{bmatrix}1\\a_{1}\\a_{1}^{2}\\\vdots\\a_{1}^{n-1}\end{bmatrix},
-\alpha_{2}=\begin{bmatrix}1\\a_{2}\\a_{2}^{2}\\\vdots\\a_{2}^{n-1}\end{bmatrix},\cd,
+\alpha_{2}=\begin{bmatrix}1\\a_{2}\\a_{2}^{2}\\\vdots\\a_{2}^{n-1}\end{bmatrix},\cdots,
 \alpha_{r}=\begin{bmatrix}1\\a_{r}\\a_{r}^{2}\\\vdots\\a_{r}^{n-1}\end{bmatrix}.
 $$
 
-证明: $\alpha_{1},\alpha_{2},\cd,\alpha_{r}$ 是线性无关的.
+证明: $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$ 是线性无关的.
 
 ## 3.3-1
 
@@ -51,7 +51,7 @@ $$
 证明: 数域 $K$ 上的 $n$ 个方程的 $n$ 元线性方程组
 
 $$
-x_{1}\alpha_{1}+x_{2}\alpha_{2}+\cd+x_{n}\alpha_{n}=\beta
+x_{1}\alpha_{1}+x_{2}\alpha_{2}+\cdots+x_{n}\alpha_{n}=\beta
 $$
 
-对任何 $\beta\in{}K^{n}$ 都有解的充分必要条件是它的系数行列式 $\lv{}A\rv\ne0$.
+对任何 $\beta\in{}K^{n}$ 都有解的充分必要条件是它的系数行列式 $\lvert{}A\rvert\ne0$.

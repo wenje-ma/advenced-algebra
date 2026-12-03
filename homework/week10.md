@@ -15,7 +15,7 @@ $$
 设 $A_{1}$ 是 $s\times{}n$ 矩阵 $A=(a_{ij})$ 的前 $s-1$ 行组成的子矩阵. 证明: 如果以 $A_{1}$ 为系数矩阵的齐次线性方程组的解都是方程
 
 $$
-a_{s1}x_{1}+a_{s2}x_{2}+\cd+a_{sn}x_{n}=0
+a_{s1}x_{1}+a_{s2}x_{2}+\cdots+a_{sn}x_{n}=0
 $$
 
 的解, 则 $A$ 的第 $s$ 行可以由 $A$ 的前 $s-1$ 行线性表出.
@@ -39,22 +39,22 @@ $$
 
 ## 3.8-4
 
-证明: 如果 $\gamma_{0}$ 是非齐次线性方程组 (1) 的一个特解, $\eta_{1},\eta_{2},\cd,\eta_{t}$ 是它的导出组的一个基础解系. 令
+证明: 如果 $\gamma_{0}$ 是非齐次线性方程组 (1) 的一个特解, $\eta_{1},\eta_{2},\cdots,\eta_{t}$ 是它的导出组的一个基础解系. 令
 
 $$
-\gamma_{1}=\gamma_{0}+\eta_{1},\gamma_{2}=\gamma_{0}+\eta_{2},\cd,\gamma_{t}=\gamma_{0}+\eta_{t}.
+\gamma_{1}=\gamma_{0}+\eta_{1},\gamma_{2}=\gamma_{0}+\eta_{2},\cdots,\gamma_{t}=\gamma_{0}+\eta_{t}.
 $$
 
 则非齐次线性方程组 (1) 的任意一个解 $\gamma$ 可以表示成
 
 $$
-\gamma=u_{0}\gamma_{0}+u_{1}\gamma_{1}+u_{2}\gamma_{2}+\cd+u_{t}\gamma_{t},
+\gamma=u_{0}\gamma_{0}+u_{1}\gamma_{1}+u_{2}\gamma_{2}+\cdots+u_{t}\gamma_{t},
 $$
 
 其中
 
 $$
-u_{0}+u_{1}+u_{2}+\cd+u_{t}=1.
+u_{0}+u_{1}+u_{2}+\cdots+u_{t}=1.
 $$
 
 ## 4.1-1
@@ -82,10 +82,10 @@ $$
 
 $$
 M=[\begin{array}{cccc}
-k&\lambda&\cd&\lambda\\
-\lambda&k&\cd&\lambda\\
+k&\lambda&\cdots&\lambda\\
+\lambda&k&\cdots&\lambda\\
 \vdots&\vdots&&\vdots\\
-\lambda&\lambda&\cd&k
+\lambda&\lambda&\cdots&k
 \end{array}]_{n\times{}n}.
 $$
 

@@ -10,7 +10,7 @@
 
 $$
 \eta_{1}=\begin{bmatrix}1\\0\\0\\\vdots\\0\end{bmatrix},
-\eta_{2}=\begin{bmatrix}1\\1\\0\\\vdots\\0\end{bmatrix},\cd,
+\eta_{2}=\begin{bmatrix}1\\1\\0\\\vdots\\0\end{bmatrix},\cdots,
 \eta_{n}=\begin{bmatrix}1\\1\\1\\\vdots\\1\end{bmatrix}
 $$
 
@@ -28,7 +28,7 @@ $$
 
 ## 3.4-4
 
-设 $U$ 是 $K^{n}$ 的一个 $r$ 维子空间, $\alpha_{1},\alpha_{2},\cd,\alpha_{r}$ 是 $U$ 中 $r$ 个向量. 证明: 如果 $U$ 中每一个向量都可以由 $\alpha_{1},\alpha_{2},\cd,\alpha_{r}$ 线性表出, 则 $\alpha_{1},\alpha_{2},\cd,\alpha_{r}$ 是 $U$ 的一个基.
+设 $U$ 是 $K^{n}$ 的一个 $r$ 维子空间, $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$ 是 $U$ 中 $r$ 个向量. 证明: 如果 $U$ 中每一个向量都可以由 $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$ 线性表出, 则 $\alpha_{1},\alpha_{2},\cdots,\alpha_{r}$ 是 $U$ 的一个基.
 
 ## 3.5-2(1)
 

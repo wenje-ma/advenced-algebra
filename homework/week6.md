@@ -2,10 +2,10 @@
 
 ## 2.6-4(1)
 
-设 $\lv{}A\rv$ 是关于 $1,2,\cd,n$ 这 $n$ 个数的 Vandermonde 行列式. 计算:
+设 $\lvert{}A\rvert$ 是关于 $1,2,\cdots,n$ 这 $n$ 个数的 Vandermonde 行列式. 计算:
 
 $$
-A\begin{bmatrix}1,2,\cd,n-1\\2,3,\cd,n\end{bmatrix}.
+A\begin{bmatrix}1,2,\cdots,n-1\\2,3,\cdots,n\end{bmatrix}.
 $$
 
 ## 3.1-3(1)
@@ -48,7 +48,7 @@ $$
 设 $r<{}n$, 证明 $K^{n}$ 的下述子集 $W$ 是一个子空间:
 
 $$
-W=\{(a_{1},a_{2},\cd,a_{r},0,\cd,0)\mid{}a_{i}\in{}K,i=1,2,\cd,r\}.
+W=\{(a_{1},a_{2},\cdots,a_{r},0,\cdots,0)\mid{}a_{i}\in{}K,i=1,2,\cdots,r\}.
 $$
 
 ## 3.2-2(1)

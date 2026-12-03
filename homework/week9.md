@@ -18,10 +18,10 @@ $$
 
 $$
 \begin{cases}
-x_{1}+ax_{2}+a^{2}x_{3}+\cd+a^{n-1}x_{n}=b_{1},\\
-x_{1}+a^{2}x_{2}+a^{4}x_{3}+\cd+a^{2(n-1)}x_{n}=b_{2},\\
-\cd\cd\cd\cd\\
-x_{1}+a^{s}x_{2}+a^{2s}x_{3}+\cd+a^{s(n-1)}x_{n}=b_{s},
+x_{1}+ax_{2}+a^{2}x_{3}+\cdots+a^{n-1}x_{n}=b_{1},\\
+x_{1}+a^{2}x_{2}+a^{4}x_{3}+\cdots+a^{2(n-1)}x_{n}=b_{2},\\
+\cdots\cdots\cdots\cdots\\
+x_{1}+a^{s}x_{2}+a^{2s}x_{3}+\cdots+a^{s(n-1)}x_{n}=b_{s},
 \end{cases}
 $$
 
@@ -33,10 +33,10 @@ $$
 
 $$
 \begin{cases}
-a_{11}x_{1}+a_{12}x_{2}+\cd+a_{1n}x_{n}=b_{1},\\
-a_{21}x_{1}+a_{22}x_{2}+\cd+a_{2n}x_{n}=b_{2},\\
-\cd\cd\cd\cd\\
-a_{n1}x_{1}+a_{n2}x_{2}+\cd+a_{nn}x_{n}=b_{n}
+a_{11}x_{1}+a_{12}x_{2}+\cdots+a_{1n}x_{n}=b_{1},\\
+a_{21}x_{1}+a_{22}x_{2}+\cdots+a_{2n}x_{n}=b_{2},\\
+\cdots\cdots\cdots\cdots\\
+a_{n1}x_{1}+a_{n2}x_{2}+\cdots+a_{nn}x_{n}=b_{n}
 \end{cases}
 $$
 
@@ -44,11 +44,11 @@ $$
 
 $$
 B=[\begin{array}{ccccc}
-a_{11}&a_{12}&\cd&a_{1n}&b_{1}\\
-a_{21}&a_{22}&\cd&a_{2n}&b_{2}\\
+a_{11}&a_{12}&\cdots&a_{1n}&b_{1}\\
+a_{21}&a_{22}&\cdots&a_{2n}&b_{2}\\
 \vdots&\vdots&&\vdots&\vdots\\
-a_{n1}&a_{n2}&\cd&a_{nn}&b_{n}\\
-b_{1}&b_{2}&\cd&b_{n}&0
+a_{n1}&a_{n2}&\cdots&a_{nn}&b_{n}\\
+b_{1}&b_{2}&\cdots&b_{n}&0
 \end{array}].
 $$
 
@@ -83,8 +83,8 @@ $$
 
 ## 3.7-4
 
-证明: 设 $n$ 元齐次线性方程组的系数矩阵的秩为 $r$ $(r<{}n)$, 设 $\delta_{1},\delta_{2},\cd,\delta_{m}$ 是方程组的解向量, 则
+证明: 设 $n$ 元齐次线性方程组的系数矩阵的秩为 $r$ $(r<{}n)$, 设 $\delta_{1},\delta_{2},\cdots,\delta_{m}$ 是方程组的解向量, 则
 
 $$
-\text{rank}\{\delta_{1},\delta_{2},\cd,\delta_{m}\}\le{}n-r.
+\text{rank}\{\delta_{1},\delta_{2},\cdots,\delta_{m}\}\le{}n-r.
 $$

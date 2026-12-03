@@ -12,7 +12,7 @@ $$
 
 ## 4.7-1
 
-判别下列对应法则是否为 $\bb{R}$ 到自身的映射, 是否为单射, 是否为满射:
+判别下列对应法则是否为 $\mathbb{R}$ 到自身的映射, 是否为单射, 是否为满射:
 
 (1) $x\mapsto{}x^{3}$;
 
@@ -38,15 +38,15 @@ A=[\begin{array}{rrrr}
 \end{array}].
 $$
 
-令 $\cal{A}(\alpha)=A\alpha$, $\forall\alpha\in{}K^{4}$.
+令 $\mathcal{A}(\alpha)=A\alpha$, $\forall\alpha\in{}K^{4}$.
 
-(1) 求 $\op{Im}\cal{A}$ 的维数和一个基;
+(1) 求 $\operatorname{Im}\mathcal{A}$ 的维数和一个基;
 
-(2) 求 $\ker\cal{A}$ 的维数和一个基.
+(2) 求 $\ker\mathcal{A}$ 的维数和一个基.
 
 ## 5.1-4
 
-写出 $\bb{Z}$ 对于模 $3$ 同余关系的商集 $\bb{Z}/(3)$.
+写出 $\mathbb{Z}$ 对于模 $3$ 同余关系的商集 $\mathbb{Z}/(3)$.
 
 ## 5.2-1(1)
 

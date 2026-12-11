@@ -2,7 +2,7 @@
 
 ## 2.6-4(1)
 
-设 $\lvert{}A\rvert$ 是关于 $1,2,\cdots,n$ 这 $n$ 个数的 Vandermonde 行列式. 计算:
+设 $|A|$ 是关于 $1,2,\cdots,n$ 这 $n$ 个数的 Vandermonde 行列式. 计算:
 
 $$
 A\begin{bmatrix}1,2,\cdots,n-1\\2,3,\cdots,n\end{bmatrix}.
